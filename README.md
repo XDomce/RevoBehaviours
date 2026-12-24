@@ -21,7 +21,7 @@ It is an add-on for [RevoTraffic](https://github.com/XDomce/RevoTraffic) and wor
 - Drivers react to your horn and high beams
 - Street races: downshift, rev, honk or flash at a racer to challenge them
 - Crashes: drivers stop, put their hazards on and wait for the police
-- Police with 1 to 5 wanted stars, a loudspeaker, radio chatter and several sirens, with voices in English and Lithuanian
+- Police with 1 to 5 wanted stars, a loudspeaker, radio chatter and several sirens, with voices in English and Lithuanian, though I intend voicing the Lithuanian police myself in the future.
 - Police stop you for speeding, racing and running red lights (red lights only on RevoTraffic roads)
 - Cars move aside for sirens
 
