@@ -41,7 +41,7 @@ All folders below are in your BeamNG user folder: `C:\Users\<name>\AppData\Local
    - the file `revoBehaviours.lua` from the zip's `lua\ge\extensions\editor` into `current\lua\ge\extensions\editor`
    - the `art` folder into `current`
 
-   **Be careful to not overwrite existing BeamNG game folders!** If Windows asks, merge the folders.
+   **Be careful to not overwrite existing BeamNG game folders!**
 3. Restart the game, or reload Lua by pressing **Ctrl+L**.
 4. Load a level and spawn traffic. For the police features, include police cars.
 5. On RevoTraffic roads it starts together with RevoTraffic's traffic control. On other maps, run this once per session in the console (`~`), set to **GE - Lua**:
